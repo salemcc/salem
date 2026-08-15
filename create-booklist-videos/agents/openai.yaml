@@ -1,0 +1,13 @@
+interface:
+  display_name: 书单视频工作室
+  short_description: 从书籍或爆款案例生成有留存、可信度与转化力的书单视频
+  default_prompt: 使用 $create-booklist-videos，将一本书或爆款案例制作成可发布的横屏或竖屏书单视频。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
